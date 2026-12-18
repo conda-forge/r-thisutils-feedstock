@@ -11,7 +11,7 @@ Home: https://mengxu98.github.io/thisutils/
 
 Package license: MIT
 
-Summary: Collection of utility functions for data analysis and computing.
+Summary: Reliable Utilities for Reusable Research Workflows
 
 Development: https://github.com/mengxu98/thisutils
 
@@ -29,7 +29,7 @@ Home: https://mengxu98.github.io/thisutils/
 
 Package license: MIT
 
-Summary: Collection of utility functions for data analysis and computing.
+Summary: Reliable Utilities for Reusable Research Workflows
 
 Development: https://github.com/mengxu98/thisutils
 
