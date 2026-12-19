@@ -3,7 +3,7 @@
 
 package:
   name: r-thisutils
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: d4c4ac1b279b530799248707f8aade53519591e301621a703152a66fc27eee15
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
